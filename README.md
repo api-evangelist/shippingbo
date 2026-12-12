@@ -81,10 +81,23 @@ Everything profiled for Shippingbo is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shippingbo Context](https://apis.io/jsonld/shippingbo/shippingbo-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Shippingbo API Rules](https://apis.io/rules/shippingbo/shippingbo-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Shippingbo Authentication](https://apis.io/security/shippingbo/shippingbo-authentication/)
 - [Shippingbo Domain Security](https://apis.io/security/shippingbo/shippingbo-domain-security/)
 
 ## Where to find this API
@@ -93,6 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.shippingbo.com)
 - [Documentation](https://developer.shippingbo.com/docs/api/i15i5zn8ewpo0-introduction)
+- [Getting started](https://developer.shippingbo.com/docs/label-api/branches/external-api/bvfmvrasceoal-application-setup)
 - [Sign up](https://app.shippingbo.com/signup?plan_id=9)
 - [Support](https://support.shippingbo.com/)
 - [Terms of service](https://www.shippingbo.com/mentions-legales/)
