@@ -93,16 +93,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.shippingbo.com)
 - [Documentation](https://developer.shippingbo.com/docs/api/i15i5zn8ewpo0-introduction)
-- [Pricing](https://www.shippingbo.com/en/tarifs/)
-- [Blog](https://www.shippingbo.com/en/blog/)
+- [Sign up](https://app.shippingbo.com/signup?plan_id=9)
+- [Support](https://support.shippingbo.com/)
+- [Terms of service](https://www.shippingbo.com/mentions-legales/)
+- [Privacy policy](https://www.shippingbo.com/politique-de-confidentialite/)
 
 ## API Evangelist rating
 
-**Kin Score 10.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -132,8 +134,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.0** — Telecommunications
+**Regulatory alignment 5.0** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shippingbo/](https://apis.io/providers/shippingbo/).
 
